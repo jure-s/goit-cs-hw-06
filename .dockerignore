@@ -1,0 +1,9 @@
+@"
+__pycache__/
+*.pyc
+.venv/
+.env
+.git
+.gitignore
+data/data.json
+"@ | Set-Content .dockerignore -Encoding UTF8
